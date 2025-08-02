@@ -1,6 +1,6 @@
-# React Vite App
+# ChatGPT Demo
 
-A React project built with Vite, TypeScript, ESLint, and Prettier.
+A demo project simulating the ChatGPT UI.
 
 ## Tech Stack
 
@@ -93,7 +93,7 @@ npm run type-check
 ## Project Structure
 
 ```
-react-vite-app/
+chatgpt-demo/
 ├── src/
 │   ├── App.tsx          # Main App component
 │   ├── App.css          # App styles
