@@ -1,0 +1,22 @@
+# React Component Guidelines
+
+## Component Definition
+- Use named function components instead of React.FC
+- Prefer: `function ComponentName() { ... }`
+- Avoid: `const ComponentName: React.FC = () => { ... }`
+
+## File Structure
+- Components should be in the `src/components` directory
+- Each component should have its own file
+- Use PascalCase for component names and files
+
+## Styling
+- Create separate CSS files for components when needed
+- Import CSS files in the component file
+- Use className for styling
+
+## Code Style
+- Follow the project's ESLint and Prettier configuration
+- ESLint handles code quality rules (no-console, prefer-const, etc.)
+- Prettier handles formatting (indentation, quotes, etc.)
+- Auto-format on save is enabled via VS Code settings 

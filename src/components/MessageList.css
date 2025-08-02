@@ -1,0 +1,6 @@
+.message-list {
+    flex: 1;
+    overflow-y: auto;
+    background-color: #343541;
+    margin-bottom: 16px;
+} 
